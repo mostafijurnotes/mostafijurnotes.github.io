@@ -3,10 +3,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/probash/mauritius-porichiti/</loc>
-    <lastmod>2026-07-20T19:35:46+04:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/</loc>
+    <lastmod>2026-07-25T17:42:49+04:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/stories/hazrat-thalaba-tawba-ek-hridoy-sporshi-ghotona/</loc>
+    <lastmod>2026-07-25T17:42:49+04:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/stories/kifoler-tawba/</loc>
+    <lastmod>2026-07-25T17:15:18+04:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/stories/hazrat-sulaiman-hikmotpurno-bichar/</loc>
+    <lastmod>2026-07-25T17:07:39+04:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/probash/mauritius-bangladeshider-jonno-keno-akorshonio/</loc>
+    <lastmod>2026-07-25T16:47:14+04:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/stories/hazrat-alir-bormo-ek-yahudi/</loc>
+    <lastmod>2026-07-25T16:38:10+04:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/quotes/jalaluddin-rumir-onuperonamulok-bani/</loc>
+    <lastmod>2026-07-25T16:29:35+04:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/probash/mauritius-porichiti/</loc>
     <lastmod>2026-07-20T19:35:46+04:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/islamic/</loc>

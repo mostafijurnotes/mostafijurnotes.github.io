@@ -8,6 +8,8 @@ description = "প্রবাস জীবন, পথচলা আর কিছ
 mainSections = ["probash", "notes", "stories", "quotes", "islamic"]
 disableSpecial1stPost = true
 defaultTheme = "light"
+ShowShareButtons = true
+ShareButtons = ["facebook", "twitter", "whatsapp", "telegram"]
 
 [[menu.main]]
 name = "হোম"
