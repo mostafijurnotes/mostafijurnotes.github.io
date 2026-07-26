@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>বাণী on মুসাফির নোটস</title>
-    <link>http://localhost:1313/quotes/</link>
+    <link>https://musafirsaid.github.io/quotes/</link>
     <description>Recent content in বাণী on মুসাফির নোটস</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Sat, 25 Jul 2026 16:29:35 +0400</lastBuildDate>
-    <atom:link href="http://localhost:1313/quotes/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://musafirsaid.github.io/quotes/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>মাওলানা জালালউদ্দিন রুমি রহমতুল্লাহি তা&#39;আলা আলাইহিঃ হৃদয় ছুঁয়ে যাওয়া অনুপ্রেরণামূলক বাণী</title>
-      <link>http://localhost:1313/quotes/jalaluddin-rumir-onuperonamulok-bani/</link>
+      <link>https://musafirsaid.github.io/quotes/jalaluddin-rumir-onuperonamulok-bani/</link>
       <pubDate>Sat, 25 Jul 2026 16:29:35 +0400</pubDate>
-      <guid>http://localhost:1313/quotes/jalaluddin-rumir-onuperonamulok-bani/</guid>
+      <guid>https://musafirsaid.github.io/quotes/jalaluddin-rumir-onuperonamulok-bani/</guid>
       <description>মাওলানা জালালউদ্দিন রুমি রহমতুল্লাহি তা&amp;#39;আলা আলাইহি-এর আত্মশুদ্ধি, মানবতা, ধৈর্য ও ইতিবাচক পরিবর্তন নিয়ে কিছু অনুপ্রেরণামূলক বাণী।</description>
     </item>
   </channel>

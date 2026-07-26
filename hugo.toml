@@ -3,6 +3,8 @@ locale = 'en-us'
 title = 'মুসাফির নোটস'
 theme = "PaperMod"
 
+pagination.pagerSize = 6
+
 [params]
 description = "প্রবাস জীবন, পথচলা আর কিছু কথা"
 mainSections = ["probash", "notes", "stories", "quotes", "islamic"]
