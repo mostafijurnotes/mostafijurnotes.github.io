@@ -1,6 +1,6 @@
-baseURL = 'https://musafirsaid.github.io/'
+baseURL = 'https://mostafijurnotes.github.io/'
 locale = 'en-us'
-title = 'মুসাফির নোটস'
+title = 'মোস্তাফিজুর নোটস'
 theme = "PaperMod"
 
 pagination.pagerSize = 6
