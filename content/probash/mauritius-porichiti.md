@@ -100,9 +100,8 @@ description = "মরিশাসের ইতিহাস, ভাষা, সং
 পর্যটকদের প্রধান আকর্ষণের মধ্যে রয়েছে—
 
 - সাদা বালুর সমুদ্রসৈকত
-- শান্ত নীলাভ **Turquoise Lagoons**
-- জলের নিচের জলপ্রপাত (Underwater Waterfall)
-- Seven Coloured Earth
+- পানির নিচের জলপ্রপাত (Underwater Waterfall)
+- সাত রঙের মাটি (Seven Coloured Earth)
 - স্কুবা ডাইভিং
 - বিভিন্ন ওয়াটার স্পোর্টস
 

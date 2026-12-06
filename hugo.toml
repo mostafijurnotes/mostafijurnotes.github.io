@@ -7,7 +7,7 @@ pagination.pagerSize = 6
 
 [params]
 description = "প্রবাস জীবন, পথচলা আর কিছু কথা"
-mainSections = ["probash", "notes", "stories", "quotes", "islamic"]
+mainSections = ["probash", "notes", "stories", "quotes", "islamic", "tech"]
 disableSpecial1stPost = true
 defaultTheme = "light"
 ShowShareButtons = true
@@ -44,6 +44,11 @@ url = "/islamic/"
 weight = 6
 
 [[menu.main]]
+name = "প্রযুক্তি"
+url = "/tech/"
+weight = 7
+
+[[menu.main]]
 name = "আমাদের সম্পর্কে"
 url = "/about/"
-weight = 7
+weight = 8
